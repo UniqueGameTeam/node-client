@@ -6,14 +6,16 @@ spec:
   replicas: 3
   selector:
     app: nginx
+    deployment: v1
   template:
     metadata:
       name: nginx
       labels:
         app: nginx
+        deployment: v1
     spec:
       containers:
       - name: nginx
-        image: dhub.yunpro.cn/junjun16818/hello-node
+        image: dhub.yunpro.cn/junjun16818/nginx
         ports:
         - containerPort: 80
