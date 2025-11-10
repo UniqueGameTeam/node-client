@@ -386,4 +386,4 @@ kubectl.node.delete('node1', function(err, node){})
     kubectl.ingress['fn']
 
 ```
-////////////--bye--
+----created by Diamond
