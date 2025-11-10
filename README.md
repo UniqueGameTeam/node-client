@@ -12,10 +12,6 @@ Node.js client library for Google's Kubernetes Kubectl And API
     npm install
     npm run build
 ```
-#test
- for test please install [minikube](https://github.com/kubernetes/minikube/releases)
-```
-    
     mocha test
 ```
 
@@ -390,3 +386,4 @@ kubectl.node.delete('node1', function(err, node){})
     kubectl.ingress['fn']
 
 ```
+////////////--bye--
